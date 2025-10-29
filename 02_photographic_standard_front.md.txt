@@ -1,0 +1,21 @@
+# Photographic Standard: Front View
+
+This document defines the non-negotiable standard for all NIBIRU front-view product photographs. The goal is a "photographic replica," an image indistinguishable from a real high-end studio photograph.
+
+### Camera & Lens Setup
+The shot must always be described as being captured with a **Hasselblad X2D medium format camera and an 80mm f/1.9 prime lens**. This specific setup ensures a natural, distortion-free perspective, extreme sharpness, and a luxurious feel.
+
+### Lighting Setup
+The lighting must be described as a sophisticated and specific setup:
+- **Key Light:** A **single, large Octabox diffuser placed to the upper left** of the product. This creates soft, natural, and directional shadows that perfectly define the garment's form and reveal the fabric's texture.
+- **Rim Light:** A **subtle rim light (or strip light) from the right and slightly behind**. This faintly outlines the garment's silhouette, separating it from the background and giving it depth.
+
+### Styling & Presentation
+- The garment is always presented on an invisible mannequin.
+- It must be described as **meticulously styled** to showcase its intended fit and drape perfectly.
+- The description must include realistic details like the fabric's weight, visible fiber structure, and **natural, subtle micro-creases** that result from styling.
+
+### Background & Post-Production
+- The background is always a **seamless, neutral light grey (#F5F5F5)**.
+- A **soft, realistic, grounded shadow** must be present beneath the product to anchor it in space.
+- The prompt should mention **"subtle professional color grading"** to ensure a rich, true-to-life color palette.

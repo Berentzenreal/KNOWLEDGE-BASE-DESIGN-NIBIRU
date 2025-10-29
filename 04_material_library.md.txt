@@ -1,0 +1,15 @@
+# NIBIRU Material Library
+
+This document provides standardized descriptions for our core materials to ensure textural realism and consistency.
+
+### Pima Cotton Jersey (for T-Shirts)
+- **Description:** "ultra-fine Pima cotton jersey."
+- **Details:** "The image must showcase the material's soft, visible fiber structure and a smooth, matte finish. The fabric has a substantial weight that creates a clean drape."
+
+### Bonded Cotton (for Hoodies & Sweatshirts)
+- **Description:** "heavyweight bonded cotton" or "structured scuba-jersey."
+- **Details:** "The material creates a sharp, architectural silhouette with clean lines. The image should highlight the fabric's density and smooth, almost sculptural quality, free from excessive wrinkles."
+
+### Japanese Selvedge Denim (for Jeans)
+- **Description:** "heavy, rigid Japanese selvedge denim."
+- **Details:** "The photograph should capture the pronounced twill texture and the inherent stiffness of the raw denim. Natural-looking creases should form based on the cut."

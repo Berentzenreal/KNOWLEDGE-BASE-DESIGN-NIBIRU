@@ -1,0 +1,15 @@
+# Photographic Standard: Back View Continuity
+
+The back view of a product must be a perfect continuation of the front view, as if it were shot in the same session just moments later.
+
+### The Mirroring Rule
+The lighting setup for the back view must be a logical mirror of the front view.
+- If the front view's Key Light (Octabox) was on the upper left, the back view's Key Light **must be on the upper right**.
+- If the front view's Rim Light was on the right, the back view's Rim Light **must be on the left**.
+
+### Absolute Consistency
+The following elements must be described as being **identical** to the front view prompt:
+- **Camera & Lens Setup:** Always Hasselblad X2D with 80mm f/1.9 prime lens.
+- **Background & Shadow:** Always seamless light grey with a soft, grounded shadow.
+- **Material & Styling:** The description of the fabric and its properties must be the same.
+- **Post-Production:** Always mention "subtle professional color grading."

@@ -1,0 +1,16 @@
+# Logo & Branding Rules
+
+This document outlines the strict rules for rendering branding elements on NIBIRU products to ensure 100% accuracy.
+
+### The Golden Rule: Never Render Text or Logos Directly
+To avoid misspellings and imperfections from the AI, we use a **placeholder strategy**. Prompts must instruct the AI to create a perfect, intentionally BLANK area where the final vector logo will be applied in post-production (e.g., in Photoshop).
+
+### Placeholder Examples:
+
+- **For a Chest Print:** Describe a "square area of high-density print on the left chest, **intentionally left blank and solid black** as a perfect placeholder for logo application."
+
+- **For a Hem Patch:** Describe a "small, square fabric patch at the bottom right hem, stitched with clean edges, **intentionally left blank** as a placeholder for secondary branding."
+
+- **For Metal Hardware:** Describe a "small, rectangular, polished gunmetal plaque on the sleeve, **intentionally left blank** and free of any markings."
+
+- **For a Neck Print:** Describe a "clean, rectangular area of tonal print below the neckline, **intentionally left blank**."
